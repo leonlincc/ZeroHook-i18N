@@ -10,3 +10,5 @@ zerohook-current.log
 exclusions.json
 Setup-GitHub.ps1
 ZeroHook.exe*
+i18n-drift-report.json
+ZeroHook-new.exe
